@@ -1,0 +1,17 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+:root{--bg:#f7fafc;--card:#ffffff;--muted:#64748b}
+html,body{height:100%}
+body{background:var(--bg)}
+.dark body{background:#0b1220}
+.btn-3d{ @apply rounded-full px-5 py-3 text-white font-semibold shadow-3d transition active:translate-y-[1px]; background: linear-gradient(180deg,#60a5fa,#2563eb); }
+.btn-3d.dark{ background: linear-gradient(180deg,#1e3a8a,#1d4ed8); }
+.icon-3d{ @apply rounded-full shadow-3d grid place-items-center; background: linear-gradient(180deg,#93c5fd,#2563eb); }
+.card{ @apply bg-white rounded-2xl shadow-md border border-slate-100 }
+.dark .card{ @apply bg-slate-900 border-slate-800 text-slate-100 }
+.sidebar{ @apply fixed inset-y-0 left-0 w-80 p-4 z-50; transform: translateX(-100%); transition: transform .28s ease; }
+.sidebar.open{ transform: translateX(0); }
+.overlay{ @apply fixed inset-0 bg-black/40 z-40 opacity-0 pointer-events-none; transition: opacity .28s ease; }
+.overlay.show{ opacity:1; pointer-events:auto }
+textarea{ @apply bg-white dark:bg-slate-900 }
+select, input{ @apply bg-white dark:bg-slate-900 }
+header{ @apply border-b border-slate-200 dark:border-slate-800 }
